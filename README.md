@@ -14,24 +14,24 @@ x install webpack
 
 ## Code insight
 
-Total: **980,073** lines of code across **65850** files in the top 5 languages.
+Total: **982,548** lines of code across **66014** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 745,912 | 144,707 | 62,859 | 35402 |
-| Json | 145,382 | 0 | 3 | 11405 |
-| Css | 37,221 | 6,228 | 3,855 | 14979 |
-| TypeScript | 26,948 | 20,891 | 4,675 | 175 |
+| JavaScript | 748,005 | 145,393 | 63,016 | 35518 |
+| Json | 145,668 | 0 | 3 | 11444 |
+| Css | 37,232 | 6,228 | 3,855 | 14982 |
+| TypeScript | 27,028 | 20,901 | 4,684 | 181 |
 | Html | 11,198 | 329 | 212 | 3889 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.8 / 10**
+Overall score: **7.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 4/28 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 7/22 approved changesets -- score normalized to 3
 - **Signed-Releases** (-1/10) — no releases found
 
 ## Source
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.113.0` (2026-11-19)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 66,023 · **Forks**: 9,678 · **Open issues**: 10,320 · **Contributors**: 863
+- **Stars**: 66,030 · **Forks**: 9,680 · **Open issues**: 10,323 · **Contributors**: 865
 
 ## Totals (cumulative)
 
-- **Releases**: 472 · **Merged PRs**: 7949 · **Open PRs**: 57 · **Closed issues**: 10272 · **Open issues**: 48 · **Commits**: 20841
+- **Releases**: 472 · **Merged PRs**: 7972 · **Open PRs**: 55 · **Closed issues**: 10274 · **Open issues**: 49 · **Commits**: 20864
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 532 | 9 | 30 | 1 | 549 |
-| last60d | 2026-10-02 | 4 | 1079 | 10 | 57 | 1 | 1137 |
-| 90d | 2026-09-02 | 6 | 1467 | 11 | 82 | 3 | 1545 |
-| last180d | 2026-06-04 | 18 | 2079 | 22 | 130 | 3 | 2198 |
-| 360d | 2025-12-06 | 31 | 2578 | 23 | 208 | 4 | 2731 |
-| last720d | 2024-12-11 | 52 | 3125 | 27 | 374 | 6 | 3258 |
+| 30d | 2026-11-02 | 1 | 537 | 8 | 30 | 2 | 575 |
+| last60d | 2026-10-03 | 4 | 1091 | 9 | 59 | 2 | 1163 |
+| 90d | 2026-09-03 | 6 | 1471 | 10 | 83 | 4 | 1571 |
+| last180d | 2026-06-05 | 18 | 2100 | 21 | 132 | 4 | 2224 |
+| 360d | 2025-12-07 | 31 | 2600 | 22 | 209 | 5 | 2757 |
+| last720d | 2024-12-12 | 52 | 3147 | 26 | 375 | 7 | 3281 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for webpack lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:57:55Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:21:51Z._
