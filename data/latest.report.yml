@@ -2,30 +2,30 @@ about:
   description: "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff."
   license: MIT
   homepage: https://webpack.js.org
-  head: a1b953d
+  head: 488e5ba
   archived: false
   latestVersion: "v5.113.0"
   latestRelease: "v5.113.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T15:55:43Z
+  collectedAt: 2026-12-02T22:20:23Z
 timeline:
   created: 2012-03-10
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-19
   lastRelease: 2026-11-19
   lastPrerelease: 
 popularity:
-  star: 66023
-  watcher: 1418
-  fork: 9678
+  star: 66030
+  watcher: 1417
+  fork: 9680
   release: 472
-  contributor: 863
-  pullRequest: 11103
-  issue: 10320
+  contributor: 865
+  pullRequest: 11126
+  issue: 10323
 language:
-  JavaScript: 26602972
+  JavaScript: 26666304
   CSS: 579810
-  TypeScript: 297135
+  TypeScript: 297841
   HTML: 206031
   WebAssembly: 24810
   Less: 1094
@@ -35,87 +35,87 @@ language:
   Smarty: 93
   SCSS: 81
   Perl: 4
-totalBytes: 27713052
+totalBytes: 27777090
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 1
-    mergedPR: 532
-    openPR: 9
+    mergedPR: 537
+    openPR: 8
     closedIssue: 30
-    openIssue: 1
-    commit: 549
+    openIssue: 2
+    commit: 575
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 4
-    mergedPR: 1079
-    openPR: 10
-    closedIssue: 57
-    openIssue: 1
-    commit: 1137
+    mergedPR: 1091
+    openPR: 9
+    closedIssue: 59
+    openIssue: 2
+    commit: 1163
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 6
-    mergedPR: 1467
-    openPR: 11
-    closedIssue: 82
-    openIssue: 3
-    commit: 1545
-  last180d:
-    since: 2026-06-04
-    release: 18
-    mergedPR: 2079
-    openPR: 22
-    closedIssue: 130
-    openIssue: 3
-    commit: 2198
-  last360d:
-    since: 2025-12-06
-    release: 31
-    mergedPR: 2578
-    openPR: 23
-    closedIssue: 208
+    mergedPR: 1471
+    openPR: 10
+    closedIssue: 83
     openIssue: 4
-    commit: 2731
+    commit: 1571
+  last180d:
+    since: 2026-06-05
+    release: 18
+    mergedPR: 2100
+    openPR: 21
+    closedIssue: 132
+    openIssue: 4
+    commit: 2224
+  last360d:
+    since: 2025-12-07
+    release: 31
+    mergedPR: 2600
+    openPR: 22
+    closedIssue: 209
+    openIssue: 5
+    commit: 2757
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 52
-    mergedPR: 3125
-    openPR: 27
-    closedIssue: 374
-    openIssue: 6
-    commit: 3258
+    mergedPR: 3147
+    openPR: 26
+    closedIssue: 375
+    openIssue: 7
+    commit: 3281
 total:
   release: 472
-  mergedPR: 7949
-  openPR: 57
-  closedIssue: 10272
-  openIssue: 48
-  commit: 20841
+  mergedPR: 7972
+  openPR: 55
+  closedIssue: 10274
+  openIssue: 49
+  commit: 20864
 ---
 path: /home/runner/.x-repo/github.com/webpack/webpack
-collectedAt: 2026-12-01T15:57:33Z
+collectedAt: 2026-12-02T22:21:36Z
 loc:
   JavaScript:
-    code: 745912
-    comments: 144707
-    blanks: 62859
-    files: 35402
+    code: 748005
+    comments: 145393
+    blanks: 63016
+    files: 35518
   Json:
-    code: 145382
+    code: 145668
     comments: 0
     blanks: 3
-    files: 11405
+    files: 11444
   Css:
-    code: 37221
+    code: 37232
     comments: 6228
     blanks: 3855
-    files: 14979
+    files: 14982
   TypeScript:
-    code: 26948
-    comments: 20891
-    blanks: 4675
-    files: 175
+    code: 27028
+    comments: 20901
+    blanks: 4684
+    files: 181
   Html:
     code: 11198
     comments: 329
@@ -137,10 +137,10 @@ loc:
     blanks: 59
     files: 99
   Yaml:
-    code: 356
-    comments: 24
+    code: 361
+    comments: 27
     blanks: 13
-    files: 3
+    files: 4
   Less:
     code: 89
     comments: 0
@@ -193,42 +193,47 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 45590
-    blanks: 22979
-    files: 2766
+    comments: 45604
+    blanks: 22981
+    files: 2767
   Text:
     code: 0
-    comments: 344
+    comments: 346
     blanks: 16
-    files: 284
+    files: 286
 total:
-  code: 988866
-  comments: 221189
-  blanks: 96250
-  files: 71036
+  code: 991341
+  comments: 221904
+  blanks: 96418
+  files: 71204
 ---
-date: "2026-12-01T14:34:33Z"
+date: "2026-12-02T21:29:34Z"
 repo:
   name: github.com/webpack/webpack
-  commit: a1b953df417cd9237a85daffa71c7d1ca61d25c7
+  commit: 488e5bad453a3ac4332b721a7423192478a263fb
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 7.8
+score: 7.3
 checks:
-  - name: Code-Review
-    score: 1
-    reason: Found 4/28 approved changesets -- score normalized to 1
-    details: null
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10
-    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 10 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Code-Review
+    score: 3
+    reason: Found 7/22 approved changesets -- score normalized to 3
+    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -247,7 +252,7 @@ checks:
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/pr-reports.yml:38'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:20'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/scorecard-upload.yml:22'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/test.yml:820'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/test.yml:821'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/benchmarks.yml:31'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/code-size.yml:21'
       - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/code-size.yml:23'
@@ -268,46 +273,21 @@ checks:
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecard.yml:19'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/test.yml:20'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/types-coverage.yml:12'
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: CII-Best-Practices
     score: 5
     reason: 'badge detected: Passing'
     details: null
-  - name: Security-Policy
-    score: 10
-    reason: security policy file detected
-    details:
-      - 'Info: security policy file detected: github.com/webpack/.github/.github/SECURITY.md:1'
-      - 'Info: Found linked content: github.com/webpack/.github/.github/SECURITY.md:1'
-      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/webpack/.github/.github/SECURITY.md:1'
-      - 'Info: Found text in security policy: github.com/webpack/.github/.github/SECURITY.md:1'
   - name: Signed-Releases
     score: -1
     reason: no releases found
     details: null
-  - name: License
+  - name: Pinned-Dependencies
     score: 10
-    reason: license file detected
+    reason: all dependencies are pinned
     details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Branch-Protection
-    score: 5
-    reason: branch protection is not maximal on development and all release branches
-    details:
-      - 'Info: ''allow deletion'' disabled on branch ''main'''
-      - 'Info: ''force pushes'' disabled on branch ''main'''
-      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''main'''
-      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
-      - 'Warn: required approving review count is 1 on branch ''main'''
-      - 'Warn: codeowners review is not required on branch ''main'''
-      - 'Warn: ''last push approval'' is disabled on branch ''main'''
-      - 'Info: status check found to merge onto on branch ''main'''
-      - 'Info: PRs are required in order to make changes on branch ''main'''
+      - 'Info:  94 out of  94 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:  16 out of  16 third-party GitHubAction dependencies pinned'
+      - 'Info:   2 out of   2 containerImage dependencies pinned'
   - name: Binary-Artifacts
     score: 0
     reason: binaries present in source code
@@ -356,19 +336,39 @@ checks:
       - 'Warn: binary detected: test/statsCases/wasm-explorer-examples-sync/testFunction.wasm:1'
       - 'Warn: binary detected: test/watchCases/wasm/caching/0/wasm.wasm:1'
       - 'Warn: binary detected: test/watchCases/wasm/caching/1/wasm.wasm:1'
-  - name: Pinned-Dependencies
-    score: 10
-    reason: all dependencies are pinned
+  - name: Branch-Protection
+    score: 5
+    reason: branch protection is not maximal on development and all release branches
     details:
-      - 'Info:  94 out of  94 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:  16 out of  16 third-party GitHubAction dependencies pinned'
-      - 'Info:   2 out of   2 containerImage dependencies pinned'
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''main'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
+      - 'Warn: required approving review count is 1 on branch ''main'''
+      - 'Warn: codeowners review is not required on branch ''main'''
+      - 'Warn: ''last push approval'' is disabled on branch ''main'''
+      - 'Info: status check found to merge onto on branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: SAST
     score: 10
     reason: SAST tool is run on all commits
     details:
       - 'Info: SAST configuration detected: CodeQL'
       - 'Info: all commits (30) are checked with a SAST tool'
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: github.com/webpack/.github/.github/SECURITY.md:1'
+      - 'Info: Found linked content: github.com/webpack/.github/.github/SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/webpack/.github/.github/SECURITY.md:1'
+      - 'Info: Found text in security policy: github.com/webpack/.github/.github/SECURITY.md:1'
   - name: Fuzzing
     score: 10
     reason: project is fuzzed
@@ -376,10 +376,32 @@ checks:
       - 'Info: JavaScriptPropertyBasedTesting integration found: test/helpers/syntaxFuzz.js:9'
       - 'Info: JavaScriptPropertyBasedTesting integration found: test/helpers/syntaxFuzz.js:9'
   - name: Vulnerabilities
-    score: 9
-    reason: 1 existing vulnerabilities detected
+    score: 0
+    reason: 23 existing vulnerabilities detected
     details:
       - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-qxr8-q827-836c'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-c859-jr93-m5j4'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-25mm-r35j-6hgm'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-3wwj-8j6r-q339'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-4pf9-5fpx-xmr6'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-6wwr-g865-f46r'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-72fp-85cc-g945'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-7c32-79xj-j3jp'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-98v3-7xjr-fg83'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-9hmx-4f52-v64x'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-ffhw-4r4q-5cwv'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-gvrf-jx37-rjv5'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-hqgx-p3r3-2cfg'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-jmj2-9c5q-vw73'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-mhqm-9wj8-w7r4'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-mpg7-vg3p-wc3m'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-p96f-8xj2-g85p'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-ph3c-p786-j4rp'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-qv2w-fc3h-pm27'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-rgjp-p5j7-w36x'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-wpwg-r92p-fjjh'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-xm6h-2993-3ch9'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-37g9-w4hg-h9qr'
   - name: CI-Tests
     score: 10
     reason: 30 out of 30 merged PRs checked by a CI test -- score normalized to 10
