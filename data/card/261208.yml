@@ -1,0 +1,211 @@
+about:
+  description: "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff."
+  license: MIT
+  homepage: https://webpack.js.org
+  head: 746a340
+  archived: false
+  latestVersion: "v5.113.0"
+  latestRelease: "v5.113.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-08T12:31:05Z
+timeline:
+  created: 2012-03-10
+  lastCommit: 2026-12-08
+  lastVersion: 2026-11-19
+  lastRelease: 2026-11-19
+  lastPrerelease: 
+popularity:
+  star: 66038
+  watcher: 1416
+  fork: 9609
+  release: 472
+  contributor: 868
+  pullRequest: 11265
+  issue: 10332
+language:
+  JavaScript: 27794063
+  CSS: 584982
+  TypeScript: 305789
+  HTML: 216418
+  WebAssembly: 24810
+  Less: 1094
+  Shell: 567
+  CoffeeScript: 325
+  Pug: 130
+  Smarty: 93
+  SCSS: 81
+  Perl: 4
+totalBytes: 28928356
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 1
+    mergedPR: 554
+    openPR: 17
+    closedIssue: 33
+    openIssue: 2
+    commit: 603
+  last60d:
+    since: 2026-10-09
+    release: 4
+    mergedPR: 1059
+    openPR: 18
+    closedIssue: 70
+    openIssue: 2
+    commit: 1152
+  last90d:
+    since: 2026-09-09
+    release: 6
+    mergedPR: 1542
+    openPR: 18
+    closedIssue: 86
+    openIssue: 4
+    commit: 1653
+  last180d:
+    since: 2026-06-11
+    release: 18
+    mergedPR: 2169
+    openPR: 29
+    closedIssue: 140
+    openIssue: 4
+    commit: 2334
+  last360d:
+    since: 2025-12-13
+    release: 31
+    mergedPR: 2712
+    openPR: 30
+    closedIssue: 217
+    openIssue: 5
+    commit: 2897
+  last720d:
+    since: 2024-12-18
+    release: 52
+    mergedPR: 3265
+    openPR: 34
+    closedIssue: 381
+    openIssue: 7
+    commit: 3398
+total:
+  release: 472
+  mergedPR: 8094
+  openPR: 61
+  closedIssue: 10286
+  openIssue: 46
+  commit: 20988
+---
+path: /home/runner/.x-repo/github.com/webpack/webpack
+collectedAt: 2026-12-08T12:32:23Z
+loc:
+  JavaScript:
+    code: 770299
+    comments: 158055
+    blanks: 65861
+    files: 36233
+  Json:
+    code: 157057
+    comments: 0
+    blanks: 3
+    files: 12050
+  Css:
+    code: 37433
+    comments: 6232
+    blanks: 3866
+    files: 15056
+  TypeScript:
+    code: 27471
+    comments: 21309
+    blanks: 4779
+    files: 189
+  Html:
+    code: 11518
+    comments: 335
+    blanks: 212
+    files: 3957
+  Xml:
+    code: 10626
+    comments: 76
+    blanks: 89
+    files: 2017
+  Svg:
+    code: 2887
+    comments: 110
+    blanks: 0
+    files: 109
+  WebAssembly:
+    code: 785
+    comments: 4
+    blanks: 59
+    files: 99
+  Yaml:
+    code: 361
+    comments: 27
+    blanks: 13
+    files: 4
+  Less:
+    code: 89
+    comments: 0
+    blanks: 14
+    files: 19
+  Toml:
+    code: 27
+    comments: 2
+    blanks: 6
+    files: 5
+  CoffeeScript:
+    code: 18
+    comments: 3
+    blanks: 4
+    files: 5
+  Cpp:
+    code: 14
+    comments: 4
+    blanks: 3
+    files: 1
+  Pan:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 3
+  Pug:
+    code: 8
+    comments: 0
+    blanks: 1
+    files: 4
+  Tsx:
+    code: 7
+    comments: 0
+    blanks: 2
+    files: 2
+  Sass:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 3
+  Jsx:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 4
+  Sh:
+    code: 4
+    comments: 2
+    blanks: 0
+    files: 4
+  Markdown:
+    code: 0
+    comments: 1034327
+    blanks: 209638
+    files: 34675
+  Text:
+    code: 0
+    comments: 373
+    blanks: 16
+    files: 313
+total:
+  code: 1027549
+  comments: 1223808
+  blanks: 286099
+  files: 104752
+---
+
+---
