@@ -14,25 +14,25 @@ x install webpack
 
 ## Code insight
 
-Total: **1,117,731** lines of code across **71125** files in the top 5 languages.
+Total: **1,142,581** lines of code across **71981** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 828,525 | 168,204 | 71,108 | 38311 |
-| Json | 189,466 | 0 | 3 | 13198 |
-| Css | 42,562 | 6,541 | 4,817 | 15275 |
-| TypeScript | 28,837 | 21,710 | 4,907 | 190 |
-| Html | 13,344 | 553 | 487 | 4151 |
+| JavaScript | 847,605 | 170,319 | 72,032 | 38778 |
+| Json | 194,391 | 0 | 3 | 13512 |
+| Css | 43,367 | 6,604 | 4,834 | 15348 |
+| TypeScript | 28,865 | 21,790 | 4,927 | 190 |
+| Html | 13,356 | 553 | 487 | 4153 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.9 / 10**
+Overall score: **7.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 3/29 approved changesets -- score normalized to 1
+- **Code-Review** (3/10) — Found 10/28 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
-- **SAST** (-1/10) — internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although …
+- **Signed-Releases** (-1/10) — no releases found
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.113.0` (2026-11-19)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 66,024 · **Forks**: 9,576 · **Open issues**: 10,345 · **Contributors**: 876
+- **Stars**: 66,011 · **Forks**: 9,554 · **Open issues**: 10,346 · **Contributors**: 876
 
 ## Totals (cumulative)
 
-- **Releases**: 472 · **Merged PRs**: 8232 · **Open PRs**: 60 · **Closed issues**: 10299 · **Open issues**: 46 · **Commits**: 21128
+- **Releases**: 472 · **Merged PRs**: 8260 · **Open PRs**: 49 · **Closed issues**: 10301 · **Open issues**: 45 · **Commits**: 21156
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 599 | 19 | 40 | 1 | 590 |
-| last60d | 2026-10-15 | 4 | 1094 | 20 | 81 | 2 | 1185 |
-| 90d | 2026-09-15 | 5 | 1611 | 20 | 94 | 2 | 1708 |
-| last180d | 2026-06-17 | 18 | 2281 | 28 | 151 | 4 | 2451 |
-| 360d | 2025-12-19 | 29 | 2832 | 30 | 230 | 5 | 3043 |
-| last720d | 2024-12-24 | 52 | 3403 | 34 | 392 | 7 | 3533 |
+| 30d | 2026-11-15 | 1 | 600 | 9 | 42 | 0 | 624 |
+| last60d | 2026-10-16 | 3 | 1106 | 10 | 83 | 1 | 1219 |
+| 90d | 2026-09-16 | 5 | 1628 | 10 | 96 | 1 | 1742 |
+| last180d | 2026-06-18 | 18 | 2300 | 18 | 152 | 3 | 2485 |
+| 360d | 2025-12-20 | 29 | 2858 | 20 | 232 | 4 | 3077 |
+| last720d | 2024-12-25 | 52 | 3431 | 24 | 393 | 6 | 3561 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for webpack lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:56:42Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:32:44Z._
