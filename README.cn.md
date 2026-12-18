@@ -14,15 +14,15 @@ x install webpack
 
 ## 代码洞察
 
-合计: **1,165,985** 行代码（覆盖前 5 种语言、共 **73166** 个文件）。
+合计: **1,183,137** 行代码（覆盖前 5 种语言、共 **73591** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| JavaScript | 863,426 | 171,391 | 72,416 | 39273 |
-| Json | 201,868 | 0 | 3 | 14192 |
-| Css | 43,392 | 6,604 | 4,834 | 15356 |
-| TypeScript | 28,893 | 21,838 | 4,941 | 190 |
-| Html | 13,410 | 556 | 487 | 4155 |
+| JavaScript | 871,271 | 172,383 | 72,815 | 39543 |
+| Json | 210,995 | 0 | 3 | 14337 |
+| Css | 43,415 | 6,604 | 4,836 | 15361 |
+| TypeScript | 28,965 | 21,883 | 4,952 | 190 |
+| Html | 13,495 | 556 | 487 | 4160 |
 
 ## OpenSSF Scorecard 评分
 
@@ -30,9 +30,9 @@ x install webpack
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 8/27 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 6/28 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
-- **SAST** (-1/10) — internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although …
+- **CI-Tests** (-1/10) — internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Alt…
 
 ## 源代码
 
@@ -42,27 +42,27 @@ x install webpack
 
 ## 发布
 
-- **最新版本**: `v5.113.0` (2026-11-19)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v5.114.0` (2026-12-18)
+- **最近提交**: 2026-12-18
 
 ## 流行度
 
-- **Star**: 66,007 · **Fork**: 9,556 · **开放 issue**: 10,351 · **贡献者**: 877
+- **Star**: 66,007 · **Fork**: 9,559 · **开放 issue**: 10,354 · **贡献者**: 877
 
 ## 累计统计
 
-- **发布数**: 472 · **已合并 PR**: 8289 · **开放 PR**: 56 · **已关闭 issue**: 10306 · **开放 issue**: 45 · **提交数**: 21184
+- **发布数**: 473 · **已合并 PR**: 8311 · **开放 PR**: 49 · **已关闭 issue**: 10308 · **开放 issue**: 46 · **提交数**: 21206
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 571 | 17 | 46 | 0 | 656 |
-| last60d | 2026-10-18 | 3 | 1094 | 18 | 87 | 1 | 1251 |
-| 90d | 2026-09-18 | 5 | 1612 | 18 | 99 | 1 | 1774 |
-| last180d | 2026-06-20 | 18 | 2316 | 25 | 157 | 3 | 2517 |
-| 360d | 2025-12-22 | 29 | 2883 | 27 | 236 | 4 | 3109 |
-| last720d | 2024-12-27 | 52 | 3459 | 31 | 397 | 6 | 3589 |
+| 30d | 2026-11-18 | 2 | 573 | 11 | 48 | 1 | 679 |
+| last60d | 2026-10-19 | 4 | 1091 | 12 | 85 | 2 | 1274 |
+| 90d | 2026-09-19 | 5 | 1628 | 12 | 101 | 2 | 1797 |
+| last180d | 2026-06-21 | 19 | 2335 | 18 | 159 | 4 | 2540 |
+| 360d | 2025-12-23 | 30 | 2901 | 20 | 238 | 5 | 3132 |
+| last720d | 2024-12-28 | 53 | 3481 | 24 | 399 | 7 | 3610 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ webpack 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T08:28:43Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:07:09Z._
