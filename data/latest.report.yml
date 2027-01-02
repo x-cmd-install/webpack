@@ -2,31 +2,31 @@ about:
   description: "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff."
   license: MIT
   homepage: https://webpack.js.org
-  head: 060725a
+  head: 37d4acd
   archived: false
   latestVersion: "v5.114.5"
   latestRelease: "v5.114.5"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:36:27Z
+  collectedAt: 2027-01-02T05:56:23Z
 timeline:
   created: 2012-03-10
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-29
   lastRelease: 2026-12-29
   lastPrerelease: 
 popularity:
-  star: 66019
+  star: 66021
   watcher: 1435
-  fork: 9512
+  fork: 9514
   release: 478
   contributor: 883
-  pullRequest: 12070
-  issue: 10424
+  pullRequest: 12109
+  issue: 10425
 language:
-  JavaScript: 32576737
-  CSS: 590543
+  JavaScript: 32809106
+  CSS: 591262
   TypeScript: 350265
-  HTML: 231358
+  HTML: 231614
   WebAssembly: 26169
   Less: 1094
   Shell: 567
@@ -35,92 +35,92 @@ language:
   Smarty: 93
   SCSS: 81
   Perl: 4
-totalBytes: 33777366
+totalBytes: 34010710
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 6
-    mergedPR: 778
+    mergedPR: 787
     openPR: 11
-    closedIssue: 102
-    openIssue: 2
-    commit: 864
+    closedIssue: 104
+    openIssue: 0
+    commit: 899
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 7
-    mergedPR: 1320
+    mergedPR: 1336
     openPR: 12
-    closedIssue: 132
-    openIssue: 3
-    commit: 1507
+    closedIssue: 134
+    openIssue: 1
+    commit: 1542
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 10
-    mergedPR: 1874
+    mergedPR: 1900
     openPR: 13
-    closedIssue: 161
-    openIssue: 3
-    commit: 2094
+    closedIssue: 164
+    openIssue: 1
+    commit: 2129
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 19
-    mergedPR: 2712
+    mergedPR: 2733
     openPR: 17
-    closedIssue: 218
-    openIssue: 4
-    commit: 2950
+    closedIssue: 221
+    openIssue: 2
+    commit: 2985
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 35
-    mergedPR: 3339
+    mergedPR: 3368
     openPR: 19
-    closedIssue: 307
-    openIssue: 5
-    commit: 3610
+    closedIssue: 309
+    openIssue: 3
+    commit: 3645
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 58
-    mergedPR: 3925
+    mergedPR: 3956
     openPR: 22
-    closedIssue: 463
-    openIssue: 7
-    commit: 4045
+    closedIssue: 466
+    openIssue: 5
+    commit: 4076
 total:
   release: 478
-  mergedPR: 8756
+  mergedPR: 8787
   openPR: 48
-  closedIssue: 10380
-  openIssue: 44
-  commit: 21641
+  closedIssue: 10383
+  openIssue: 42
+  commit: 21672
 ---
 path: /home/runner/.x-repo/github.com/webpack/webpack
-collectedAt: 2027-01-01T06:38:32Z
+collectedAt: 2027-01-02T05:57:56Z
 loc:
   JavaScript:
-    code: 986139
-    comments: 184976
-    blanks: 77637
-    files: 45121
+    code: 993466
+    comments: 186284
+    blanks: 78074
+    files: 45328
   Json:
-    code: 303046
+    code: 295730
     comments: 0
     blanks: 3
-    files: 17751
+    files: 17860
   Css:
-    code: 46119
-    comments: 6797
-    blanks: 5155
-    files: 15555
+    code: 46351
+    comments: 6815
+    blanks: 5168
+    files: 15603
   TypeScript:
-    code: 34269
-    comments: 22628
-    blanks: 5184
+    code: 34306
+    comments: 22653
+    blanks: 5189
     files: 286
   Html:
-    code: 14511
-    comments: 580
-    blanks: 489
-    files: 4329
+    code: 14540
+    comments: 583
+    blanks: 492
+    files: 4343
   Xml:
     code: 10818
     comments: 86
@@ -193,32 +193,32 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 2157285
-    blanks: 425678
-    files: 42190
+    comments: 2177028
+    blanks: 427193
+    files: 42307
   Text:
     code: 0
-    comments: 588
+    comments: 589
     blanks: 16
-    files: 469
+    files: 470
 total:
-  code: 1410353
-  comments: 2376164
-  blanks: 516004
-  files: 128136
+  code: 1410673
+  comments: 2397272
+  blanks: 517981
+  files: 128632
 ---
-date: "2027-01-01T05:36:36Z"
+date: "2027-01-02T02:54:19Z"
 repo:
   name: github.com/webpack/webpack
-  commit: 060725a1d521c7a83a3d0c7919afcb8339782bcd
+  commit: 37d4acd61c5906b0faa275ea54e18186497a8d37
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 6.4
+score: 6.2
 checks:
   - name: Code-Review
-    score: 2
-    reason: Found 7/28 approved changesets -- score normalized to 2
+    score: 0
+    reason: Found 1/28 approved changesets -- score normalized to 0
     details: null
   - name: Maintained
     score: 10
@@ -234,14 +234,12 @@ checks:
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Dangerous-Workflow
+  - name: License
     score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
-  - name: CII-Best-Practices
-    score: 5
-    reason: 'badge detected: Passing'
-    details: null
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Token-Permissions
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
@@ -268,8 +266,8 @@ checks:
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/fuzz.yml:36'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/labeler.yml:15'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/module-loading.yml:11'
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pr-quality.yml:4'
       - 'Info: topLevel ''issues'' permission set to ''read'': .github/workflows/pr-quality.yml:5'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pr-quality.yml:4'
       - 'Info: found token with ''none'' permissions: .github/workflows/pr-reports.yml:1'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/release-announcement.yml:10'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:11'
@@ -277,23 +275,25 @@ checks:
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecard.yml:19'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/test.yml:19'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/types-coverage.yml:11'
-  - name: License
+  - name: Dangerous-Workflow
     score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Signed-Releases
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: CII-Best-Practices
+    score: 5
+    reason: 'badge detected: Passing'
+    details: null
+  - name: CI-Tests
     score: -1
-    reason: no releases found
+    reason: 'internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
   - name: SAST
     score: -1
     reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
-  - name: CI-Tests
+  - name: Signed-Releases
     score: -1
-    reason: 'internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
+    reason: no releases found
     details: null
   - name: Branch-Protection
     score: 5
@@ -316,13 +316,6 @@ checks:
       - 'Info: Found linked content: github.com/webpack/.github/.github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/webpack/.github/.github/SECURITY.md:1'
       - 'Info: Found text in security policy: github.com/webpack/.github/.github/SECURITY.md:1'
-  - name: Pinned-Dependencies
-    score: 10
-    reason: all dependencies are pinned
-    details:
-      - 'Info: 111 out of 111 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:  18 out of  18 third-party GitHubAction dependencies pinned'
-      - 'Info:   3 out of   3 containerImage dependencies pinned'
   - name: Binary-Artifacts
     score: 0
     reason: binaries present in source code
@@ -373,6 +366,13 @@ checks:
       - 'Warn: binary detected: test/statsCases/wasm-explorer-examples-sync/testFunction.wasm:1'
       - 'Warn: binary detected: test/watchCases/wasm/caching/0/wasm.wasm:1'
       - 'Warn: binary detected: test/watchCases/wasm/caching/1/wasm.wasm:1'
+  - name: Pinned-Dependencies
+    score: 10
+    reason: all dependencies are pinned
+    details:
+      - 'Info: 111 out of 111 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:  18 out of  18 third-party GitHubAction dependencies pinned'
+      - 'Info:   3 out of   3 containerImage dependencies pinned'
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed
